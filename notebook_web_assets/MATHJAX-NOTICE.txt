@@ -1,0 +1,5 @@
+MathJax 3.2.2, tex-svg.js
+Copyright (c) 2009-2022 The MathJax Consortium. Licensed under Apache-2.0.
+Source: https://github.com/mathjax/MathJax
+Distribution: https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js
+Original reader CSS/JS: VoyagerX, Apache-2.0; D2L-inspired layout, no D2L theme source copied.

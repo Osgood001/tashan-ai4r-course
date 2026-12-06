@@ -1,0 +1,21 @@
+{
+  "owner": "Oscope",
+  "gallery_id": "68b632c3-ecf6-4d33-9882-ea64c3eec888",
+  "category": "website",
+  "entry_file": "site/index.html",
+  "private": false,
+  "include": [
+    "README.md",
+    "*.ipynb",
+    "docs/**",
+    "site/**"
+  ],
+  "exclude": [
+    "**/__pycache__/**",
+    "**/.ipynb_checkpoints/**",
+    "**/*.pyc"
+  ],
+  "generated_dirs": ["site"],
+  "max_files": 50,
+  "max_file_bytes": 5242880
+}

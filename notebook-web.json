@@ -1,0 +1,14 @@
+{
+  "title": "创建自己的科学评测任务：从第一性原理验证到实验闭环",
+  "notebooks": ["*.ipynb"],
+  "exclude_notebooks": [],
+  "notebook_order": ["他山魔搭_AI_for_Research_课程_OSG.ipynb"],
+  "entry_notebook": "他山魔搭_AI_for_Research_课程_OSG.ipynb",
+  "output_dir": "site",
+  "fullscreen_clearance_px": 48,
+  "hide_cell_tags": ["hide-web", "remove_cell"],
+  "hide_cell_source_contains": [],
+  "titles": {
+    "他山魔搭_AI_for_Research_课程_OSG.ipynb": "从“造个彩虹”到 Harbor 纯本地闭环（实战 Notebook）"
+  }
+}
